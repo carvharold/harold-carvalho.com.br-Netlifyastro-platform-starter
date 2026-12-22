@@ -1,4 +1,4 @@
-@harold carvalho.com.br-# Astro on Netlify Platform Starter
+@harold carvalho.com.br-# Astro on Netlify Platform Starter Gerenciar tópicos 
 
 [Live Demo](https://astro-platform-starter.netlify.app/)
 
